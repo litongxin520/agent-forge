@@ -1,5 +1,12 @@
 # agent-forge
 
+[中文](README.md) | [English](README.en.md)
+
+[![CI](https://github.com/litongxin520/agent-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/litongxin520/agent-forge/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/litongxin520/agent-forge?style=social)](https://github.com/litongxin520/agent-forge/stargazers)
+
+![agent-forge offline demo](docs/demo.png)
+
+
 零依赖 AI 智能体框架：纯 Python 标准库实现，开箱离线可跑，换上真实 LLM 即可投入使用。
 
 ## 特性
