@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-forge"
+version = "0.1.0"
+description = "零依赖 AI 智能体框架：ReAct、工具调用、TF-IDF 记忆、多智能体编排"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+agent-forge = "agent_forge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
